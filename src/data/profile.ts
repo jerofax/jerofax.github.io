@@ -176,12 +176,12 @@ export const proyectos: readonly Project[] = [
   {
     titulo: "Explog · Matemáticas experimentales",
     resumen:
-      "Repositorio del curso de posgrado de Matemáticas Experimentales: usar la computadora como laboratorio para plantear una pregunta, programar el experimento y dejar que los datos sugieran o tumben conjeturas. Reúne tres temas: el teorema de Gauss-Bonnet discreto; el flujo de Ricci discreto sobre superficies trianguladas, que redistribuye la curvatura sin cambiar su suma total; y el teorema de Erdős–Kac, según el cual el número de factores primos distintos de un entero se distribuye como una campana normal, que se explora con experimentos numéricos.",
+      "Repositorio del curso de posgrado de Matemáticas Experimentales: usar la computadora como laboratorio para plantear una pregunta, programar el experimento y dejar que los datos sugieran o tumben conjeturas. Reúne tres temas: el teorema de Gauss-Bonnet discreto; una introducción a la teoría geométrica de la medida a través de las burbujas, que cuenta cómo las leyes que Plateau observó con jabón se volvieron teoremas y termina con la doble burbuja; y el teorema de Erdős–Kac, según el cual el número de factores primos distintos de un entero se distribuye como una campana normal, que se explora con experimentos numéricos.",
     estado: "En curso",
-    tags: ["Gauss-Bonnet discreto", "Flujo de Ricci", "Erdős–Kac"],
+    tags: ["Gauss-Bonnet discreto", "Teoría geométrica de la medida", "Erdős–Kac"],
     enlaces: [
       { url: "https://github.com/jerofax/explog", texto: "Ver repositorio" },
-      { url: "https://explog.xyz", texto: "Visitar explog.xyz" },
+      { url: "https://jerofax.github.io/explog/", texto: "Visitar el sitio" },
     ],
   },
   {
