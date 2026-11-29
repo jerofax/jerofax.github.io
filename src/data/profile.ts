@@ -181,7 +181,7 @@ export const proyectos: readonly Project[] = [
     tags: ["Gauss-Bonnet discreto", "Teoría geométrica de la medida", "Erdős–Kac"],
     enlaces: [
       { url: "https://github.com/jerofax/explog", texto: "Ver repositorio" },
-      { url: "https://explog.xyz", texto: "Visitar explog.xyz" },
+      { url: "https://jerofax.github.io/explog/", texto: "Visitar el sitio" },
     ],
   },
   {
