@@ -176,13 +176,12 @@ export const proyectos: readonly Project[] = [
   {
     titulo: "Explog · Matemáticas experimentales",
     resumen:
-      "Repositorio del curso de posgrado de Matemáticas Experimentales: usar la computadora como laboratorio para plantear una pregunta, programar el experimento y dejar que los datos sugieran o tumben conjeturas. Reúne tres temas: el teorema de Gauss-Bonnet discreto; una introducción a la teoría geométrica de la medida a través de las burbujas, que pregunta por qué tienen la forma que tienen y por qué demostrarlo tomó más de cien años, con experimentos de jabón, las leyes de Plateau y el teorema de la doble burbuja; y el teorema de Erdős–Kac, según el cual el número de factores primos distintos de un entero se distribuye como una campana normal, que se explora con experimentos numéricos.",
+      "Repositorio del curso de posgrado de Matemáticas Experimentales. Reúne dos trabajos: el teorema de Erdős–Kac, que dice que la cantidad de factores primos distintos de un número se distribuye como una campana normal, explorado con experimentos numéricos; y una introducción a la teoría geométrica de la medida a partir de las burbujas de jabón: por qué tienen la forma que tienen, las leyes de Plateau y el teorema de la doble burbuja.",
     estado: "En curso",
-    tags: ["Gauss-Bonnet discreto", "Teoría geométrica de la medida", "Erdős–Kac"],
+    tags: ["Teoría geométrica de la medida", "Erdős–Kac"],
     enlaces: [
       { url: "https://github.com/jerofax/explog", texto: "Ver repositorio" },
       { url: "https://jerofax.github.io/explog/", texto: "Visitar el sitio" },
-      { url: "https://jerofax.github.io/explog/burbujas/", texto: "Ver la presentación de burbujas" },
     ],
   },
   {
